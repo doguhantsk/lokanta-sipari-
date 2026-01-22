@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.start-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.start-container {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  padding: 60px 40px;
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+}
+
+.start-container h1 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 42px;
+}
+
+.start-container p {
+  color: #666;
+  margin-bottom: 50px;
+  font-size: 18px;
+}
+
+.start-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.start-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 40px 30px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: all 0.3s;
+  color: white;
+}
+
+.customer-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.customer-btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(102, 126, 234, 0.4);
+}
+
+.admin-btn {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.admin-btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(245, 87, 108, 0.4);
+}
+
+.report-btn {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  grid-column: 1 / -1;
+}
+
+.report-btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(79, 172, 254, 0.4);
+}
+
+.btn-icon {
+  font-size: 48px;
+}
+
+.btn-text {
+  font-size: 16px;
+}
+
+@media (max-width: 600px) {
+  .start-container {
+    padding: 40px 20px;
+  }
+
+  .start-container h1 {
+    font-size: 32px;
+  }
+
+  .start-buttons {
+    grid-template-columns: 1fr;
+  }
+
+  .start-btn {
+    padding: 30px 20px;
+  }
+
+  .btn-icon {
+    font-size: 40px;
+  }
+}
